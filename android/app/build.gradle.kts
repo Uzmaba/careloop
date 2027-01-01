@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.uzmaba.careloop1"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.uzmaba.careloop1"
